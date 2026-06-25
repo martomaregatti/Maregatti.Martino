@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.PrincipalController"
+      spacing="10" style="-fx-padding: 15;">
+
+    <HBox spacing="10">
+        <Button text="Agregar" onAction="#agregarProducto" fx:id="btnAgregar"/>
+        <Button text="Modificar" onAction="#modificarProducto" fx:id="btnModificar"/>
+        <Button text="Eliminar" onAction="#eliminarProducto" fx:id="btnEliminar"/>
+        <Button text="Exportar premium" onAction="#exportarPremium" fx:id="btnExportar"/>
+        <Button text="Ver premium" onAction="#verPremium" fx:id="btnVerPremium"/>
+        <Button text="Valor inventario" onAction="#verInventario" fx:id="btnInventario"/>
+    </HBox>
+
+    <ListView fx:id="listViewProductos" prefHeight="400"/>
+
+</VBox>

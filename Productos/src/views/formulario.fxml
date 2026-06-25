@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.FormularioController"
+      spacing="10" style="-fx-padding: 15;" prefWidth="380">
+
+    <Label text="Tipo de producto:"/>
+    <ChoiceBox fx:id="cbTipo" maxWidth="Infinity" onAction="#onTipoCambiado"/>
+
+    <Label text="Codigo:"/>
+    <TextField fx:id="txtCodigo"/>
+
+    <Label text="Marca:"/>
+    <TextField fx:id="txtMarca"/>
+
+    <Label text="Modelo:"/>
+    <TextField fx:id="txtModelo"/>
+
+    <Label text="Precio:"/>
+    <TextField fx:id="txtPrecio"/>
+
+    <Label text="Stock:"/>
+    <TextField fx:id="txtStock"/>
+
+    <Label text="Proveedor:"/>
+    <ChoiceBox fx:id="cbProveedor" maxWidth="Infinity"/>
+
+    <Label fx:id="lblDatoExtra" text="Garantia (meses):"/>
+    <TextField fx:id="txtDatoExtra"/>
+
+    <HBox spacing="10">
+        <Button text="Aceptar" fx:id="btnAceptar"/>
+        <Button text="Cancelar" fx:id="btnCancelar"/>
+    </HBox>
+
+</VBox>

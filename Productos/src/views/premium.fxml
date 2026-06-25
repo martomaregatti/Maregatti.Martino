@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.PremiumController"
+      spacing="10" style="-fx-padding: 15;" prefWidth="500" prefHeight="400">
+
+    <Label text="Productos con precio superior a $500.000:" style="-fx-font-weight: bold;"/>
+    <TextArea fx:id="txtAreaContenido" editable="false" prefHeight="320" wrapText="true"/>
+    <Button text="Cerrar" onAction="#cerrar"/>
+
+</VBox>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.InventarioController"
+      spacing="15" style="-fx-padding: 20;" prefWidth="300">
+
+    <Label text="Valor total del inventario:" style="-fx-font-weight: bold; -fx-font-size: 14;"/>
+    <Label fx:id="lblTotal" text="$0.00" style="-fx-font-size: 18;"/>
+    <Button text="Cerrar" onAction="#cerrar"/>
+
+</VBox>
